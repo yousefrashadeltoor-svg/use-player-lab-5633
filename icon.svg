@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="USE PLAYER">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#6366f1"/>
+    </linearGradient>
+    <radialGradient id="disc" cx="0.5" cy="0.42" r="0.65">
+      <stop offset="0" stop-color="#3a3a40"/>
+      <stop offset="0.55" stop-color="#17171a"/>
+      <stop offset="1" stop-color="#0a0a0c"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="116" fill="#141414"/>
+  <circle cx="256" cy="256" r="176" fill="url(#disc)"/>
+  <g fill="none" stroke="#ffffff" stroke-opacity="0.10" stroke-width="3">
+    <circle cx="256" cy="256" r="150"/>
+    <circle cx="256" cy="256" r="132"/>
+    <circle cx="256" cy="256" r="114"/>
+  </g>
+  <circle cx="256" cy="256" r="74" fill="url(#g)"/>
+  <circle cx="256" cy="256" r="22" fill="#141414"/>
+  <path d="M232 214v96a34 34 0 1 1-16-29v-42l72-16v74a34 34 0 1 1-16-29v-70z" fill="#0b1220" fill-opacity="0.0"/>
+  <path d="M286 176l-76 17v84a30 30 0 1 1-14-25.5V196z" fill="#0b1220" opacity="0.85"/>
+  <path d="M96 416h320" stroke="url(#g)" stroke-width="10" stroke-linecap="round" opacity="0.9"/>
+</svg>
