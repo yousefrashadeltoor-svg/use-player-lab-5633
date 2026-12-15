@@ -2,7 +2,7 @@ import type { AppLanguage } from "./types";
 
 const dict = {
   ar: {
-    appName: "MusicBox OS",
+    appName: "USE PLAYER",
     appSubtitle: "منصة الوسائط الذكية",
     home: "الرئيسية",
     player: "مشغل الموسيقى",
@@ -79,7 +79,7 @@ const dict = {
     unknownAlbum: "ألبوم غير محدد",
   },
   en: {
-    appName: "MusicBox OS",
+    appName: "USE PLAYER",
     appSubtitle: "Intelligent Media Studio",
     home: "Home",
     player: "MusicBox Player",

@@ -67,8 +67,8 @@ export function HomeView() {
               <SnowflakeIcon className="h-3.5 w-3.5 text-sky-400" />
               <span>
                 {isAr
-                  ? `MusicBox OS · Polar.ai محلي (${aiStats ? `${aiStats.sizeMB} MB · ${aiStats.totalCommands.toLocaleString()} أمر` : "جاهز"})`
-                  : `MusicBox OS · Local Polar.ai (${aiStats ? `${aiStats.sizeMB} MB` : "Ready"})`}
+                  ? `USE PLAYER · Joseph MR محلي (${aiStats ? `${aiStats.sizeMB} MB · ${aiStats.totalCommands.toLocaleString()} أمر` : "جاهز"})`
+                  : `USE PLAYER · Local Polar.ai (${aiStats ? `${aiStats.sizeMB} MB` : "Ready"})`}
               </span>
             </div>
             <h1 className="text-2xl sm:text-3xl font-bold text-white tracking-tight">

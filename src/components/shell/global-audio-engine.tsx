@@ -105,7 +105,7 @@ export function GlobalAudioEngine() {
     try {
       navigator.mediaSession.metadata = new MediaMetadata({
         title: activeTrack.title,
-        artist: activeTrack.artist || "MusicBox OS",
+        artist: activeTrack.artist || "USE PLAYER",
         album: activeTrack.album || "",
         artwork: activeTrack.coverUrl ? [{ src: activeTrack.coverUrl, sizes: "512x512" }] : [],
       });

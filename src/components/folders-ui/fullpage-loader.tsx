@@ -30,7 +30,7 @@ export function FullpageLoader() {
           </div>
         </div>
         <p className="text-xs font-medium tracking-widest uppercase text-white/55">
-          MusicBox OS · Polar.ai
+          USE PLAYER · Joseph MR
         </p>
       </div>
     </div>

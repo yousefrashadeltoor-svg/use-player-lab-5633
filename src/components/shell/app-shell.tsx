@@ -258,7 +258,7 @@ export function AppShell() {
               <Music2 className="h-5 w-5 text-white" />
             </div>
             <div className="min-w-0">
-              <p className="text-sm font-bold text-white tracking-tight truncate">MusicBox OS</p>
+              <p className="text-sm font-bold text-white tracking-tight truncate">USE PLAYER</p>
               <p className="text-[10px] text-white/45 truncate">
                 {activeCount} {isAr ? "ملف · بدون IndexedDB" : "files · OPFS + Vault"}
               </p>
@@ -328,7 +328,7 @@ export function AppShell() {
                 <div className="flex items-center justify-between px-4 py-4 border-b border-white/10">
                   <span className="text-sm font-bold text-white flex items-center gap-2">
                     <Music2 className="h-4 w-4 text-sky-400" />
-                    MusicBox OS
+                    USE PLAYER
                   </span>
                   <button
                     type="button"
