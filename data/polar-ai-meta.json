@@ -1,0 +1,661 @@
+{
+  "version": "Polar-Local-4.5-Pro",
+  "generatedAt": "2026-12-09T00:40:15.351Z",
+  "filePath": "data/polar-ai-corpus.ndjson",
+  "sizeBytes": 9689617,
+  "sizeMB": 9.24,
+  "totalCommands": 65766,
+  "totalIntents": 70,
+  "languages": [
+    "ar (MSA + Egyptian + Gulf + Levantine)",
+    "en",
+    "franco-arab"
+  ],
+  "intentCatalog": [
+    {
+      "intent": "rename_file",
+      "domain": "files",
+      "descAr": "إعادة تسمية أي ملف (موسيقى، فيديو، صورة، مستند)",
+      "descEn": "Rename any media or document file",
+      "slots": [
+        "target",
+        "newValue"
+      ],
+      "count": 3419
+    },
+    {
+      "intent": "delete_file",
+      "domain": "files",
+      "descAr": "نقل ملف إلى سلة المحذوفات (حذف آمن قابل للاسترجاع)",
+      "descEn": "Move a file to trash safely",
+      "slots": [
+        "target"
+      ],
+      "count": 3172
+    },
+    {
+      "intent": "permanent_delete",
+      "domain": "files",
+      "descAr": "حذف ملف نهائياً بدون إمكانية الاسترجاع",
+      "descEn": "Permanently delete a file",
+      "slots": [
+        "target"
+      ],
+      "count": 1649
+    },
+    {
+      "intent": "restore_file",
+      "domain": "files",
+      "descAr": "استرجاع ملف من سلة المحذوفات",
+      "descEn": "Restore a file from trash",
+      "slots": [
+        "target"
+      ],
+      "count": 2325
+    },
+    {
+      "intent": "empty_trash",
+      "domain": "files",
+      "descAr": "إفراغ سلة المحذوفات بالكامل",
+      "descEn": "Empty the trash bin completely",
+      "slots": [],
+      "count": 585
+    },
+    {
+      "intent": "move_file",
+      "domain": "files",
+      "descAr": "نقل ملف إلى مجلد آخر",
+      "descEn": "Move a file to another folder",
+      "slots": [
+        "target",
+        "destination"
+      ],
+      "count": 2868
+    },
+    {
+      "intent": "change_cover",
+      "domain": "metadata",
+      "descAr": "تغيير صورة الغلاف أو الصورة المصغرة لملف أو ألبوم",
+      "descEn": "Change cover art or thumbnail of a file",
+      "slots": [
+        "target",
+        "cover"
+      ],
+      "count": 2058
+    },
+    {
+      "intent": "remove_cover",
+      "domain": "metadata",
+      "descAr": "إزالة صورة الغلاف من ملف",
+      "descEn": "Remove cover art from a file",
+      "slots": [
+        "target"
+      ],
+      "count": 902
+    },
+    {
+      "intent": "edit_artist",
+      "domain": "metadata",
+      "descAr": "تعديل اسم الفنان أو المطرب لملف صوتي أو فيديو",
+      "descEn": "Edit the artist name of a track",
+      "slots": [
+        "target",
+        "newValue"
+      ],
+      "count": 1170
+    },
+    {
+      "intent": "edit_album",
+      "domain": "metadata",
+      "descAr": "تعديل اسم الألبوم لملف صوتي",
+      "descEn": "Edit the album name of a track",
+      "slots": [
+        "target",
+        "newValue"
+      ],
+      "count": 960
+    },
+    {
+      "intent": "edit_genre",
+      "domain": "metadata",
+      "descAr": "تعديل النوع الموسيقي أو التصنيف لملف",
+      "descEn": "Edit the genre of a media file",
+      "slots": [
+        "target",
+        "newValue"
+      ],
+      "count": 999
+    },
+    {
+      "intent": "edit_year",
+      "domain": "metadata",
+      "descAr": "تعديل سنة الإصدار لملف",
+      "descEn": "Edit the release year of a file",
+      "slots": [
+        "target",
+        "newValue"
+      ],
+      "count": 706
+    },
+    {
+      "intent": "edit_lyrics",
+      "domain": "metadata",
+      "descAr": "إضافة أو تعديل كلمات الأغنية (Lyrics / LRC)",
+      "descEn": "Add or edit track lyrics",
+      "slots": [
+        "target",
+        "newValue"
+      ],
+      "count": 989
+    },
+    {
+      "intent": "add_tag",
+      "domain": "metadata",
+      "descAr": "إضافة وسم (Tag) إلى ملف لتسهيل البحث والتنظيم",
+      "descEn": "Add a tag to a file",
+      "slots": [
+        "target",
+        "newValue"
+      ],
+      "count": 1050
+    },
+    {
+      "intent": "toggle_favorite",
+      "domain": "files",
+      "descAr": "إضافة أو إزالة ملف من المفضلة",
+      "descEn": "Add or remove a file from favorites",
+      "slots": [
+        "target"
+      ],
+      "count": 2363
+    },
+    {
+      "intent": "file_info",
+      "domain": "files",
+      "descAr": "عرض التفاصيل والمعلومات الكاملة لأي ملف",
+      "descEn": "Show full metadata and details of a file",
+      "slots": [
+        "target"
+      ],
+      "count": 2755
+    },
+    {
+      "intent": "summarize_doc",
+      "domain": "documents",
+      "descAr": "قراءة وتلخيص محتوى ملف نصي أو مستند محلياً",
+      "descEn": "Read and summarize a text document locally",
+      "slots": [
+        "target"
+      ],
+      "count": 1263
+    },
+    {
+      "intent": "batch_organize_type",
+      "domain": "automation",
+      "descAr": "تنظيم وترتيب جميع الملفات تلقائياً داخل مجلداتها حسب النوع",
+      "descEn": "Auto-organize all files into folders by media type",
+      "slots": [],
+      "count": 798
+    },
+    {
+      "intent": "batch_organize_artist",
+      "domain": "automation",
+      "descAr": "إنشاء مجلدات وتنظيم الأغاني تلقائياً حسب اسم الفنان",
+      "descEn": "Auto-organize music into folders by artist",
+      "slots": [],
+      "count": 292
+    },
+    {
+      "intent": "find_duplicates",
+      "domain": "automation",
+      "descAr": "البحث عن الملفات المكررة في المكتبة",
+      "descEn": "Scan and find duplicate files in the library",
+      "slots": [],
+      "count": 659
+    },
+    {
+      "intent": "create_folder",
+      "domain": "folders",
+      "descAr": "إنشاء مجلد جديد",
+      "descEn": "Create a new folder",
+      "slots": [
+        "newValue"
+      ],
+      "count": 535
+    },
+    {
+      "intent": "rename_folder",
+      "domain": "folders",
+      "descAr": "إعادة تسمية مجلد موجود",
+      "descEn": "Rename an existing folder",
+      "slots": [
+        "target",
+        "newValue"
+      ],
+      "count": 585
+    },
+    {
+      "intent": "delete_folder",
+      "domain": "folders",
+      "descAr": "حذف مجلد من المكتبة",
+      "descEn": "Delete a folder",
+      "slots": [
+        "target"
+      ],
+      "count": 623
+    },
+    {
+      "intent": "list_folders",
+      "domain": "folders",
+      "descAr": "عرض قائمة جميع المجلدات وعدد الملفات بداخلها",
+      "descEn": "List all folders and their file counts",
+      "slots": [],
+      "count": 266
+    },
+    {
+      "intent": "link_device_folder",
+      "domain": "storage",
+      "descAr": "ربط مجلد محلي من الجهاز مباشرة بدون نسخ (File System Access API)",
+      "descEn": "Link a local device folder directly in-place",
+      "slots": [],
+      "count": 437
+    },
+    {
+      "intent": "import_files",
+      "domain": "storage",
+      "descAr": "فتح نافذة استيراد ورفع ملفات جديدة إلى المكتبة",
+      "descEn": "Open file import dialog",
+      "slots": [],
+      "count": 734
+    },
+    {
+      "intent": "create_playlist",
+      "domain": "playlists",
+      "descAr": "إنشاء قائمة تشغيل جديدة",
+      "descEn": "Create a new playlist",
+      "slots": [
+        "newValue"
+      ],
+      "count": 446
+    },
+    {
+      "intent": "rename_playlist",
+      "domain": "playlists",
+      "descAr": "إعادة تسمية قائمة تشغيل",
+      "descEn": "Rename a playlist",
+      "slots": [
+        "target",
+        "newValue"
+      ],
+      "count": 455
+    },
+    {
+      "intent": "delete_playlist",
+      "domain": "playlists",
+      "descAr": "حذف قائمة تشغيل",
+      "descEn": "Delete a playlist",
+      "slots": [
+        "target"
+      ],
+      "count": 513
+    },
+    {
+      "intent": "add_to_playlist",
+      "domain": "playlists",
+      "descAr": "إضافة أغنية أو فيديو إلى قائمة تشغيل",
+      "descEn": "Add a track or video to a playlist",
+      "slots": [
+        "target",
+        "destination"
+      ],
+      "count": 1053
+    },
+    {
+      "intent": "remove_from_playlist",
+      "domain": "playlists",
+      "descAr": "إزالة عنصر من قائمة تشغيل",
+      "descEn": "Remove a track from a playlist",
+      "slots": [
+        "target",
+        "destination"
+      ],
+      "count": 574
+    },
+    {
+      "intent": "play_playlist",
+      "domain": "playlists",
+      "descAr": "تشغيل قائمة تشغيل معينة",
+      "descEn": "Play a specific playlist",
+      "slots": [
+        "target"
+      ],
+      "count": 688
+    },
+    {
+      "intent": "list_playlists",
+      "domain": "playlists",
+      "descAr": "عرض جميع قوائم التشغيل المتوفرة",
+      "descEn": "List all available playlists",
+      "slots": [],
+      "count": 160
+    },
+    {
+      "intent": "play_media",
+      "domain": "playback",
+      "descAr": "تشغيل أو فتح أغنية أو فيديو أو صورة أو مستند",
+      "descEn": "Play or open a song, video, image, or document",
+      "slots": [
+        "target"
+      ],
+      "count": 2879
+    },
+    {
+      "intent": "pause_media",
+      "domain": "playback",
+      "descAr": "إيقاف التشغيل مؤقتاً",
+      "descEn": "Pause current playback",
+      "slots": [],
+      "count": 935
+    },
+    {
+      "intent": "resume_media",
+      "domain": "playback",
+      "descAr": "استئناف ومتابعة التشغيل",
+      "descEn": "Resume current playback",
+      "slots": [],
+      "count": 678
+    },
+    {
+      "intent": "next_track",
+      "domain": "playback",
+      "descAr": "الانتقال إلى المقطع التالي في قائمة الانتظار",
+      "descEn": "Skip to the next track",
+      "slots": [],
+      "count": 733
+    },
+    {
+      "intent": "prev_track",
+      "domain": "playback",
+      "descAr": "الرجوع إلى المقطع السابق",
+      "descEn": "Go back to the previous track",
+      "slots": [],
+      "count": 481
+    },
+    {
+      "intent": "seek_forward",
+      "domain": "playback",
+      "descAr": "تقديم التشغيل للأمام بعدد من الثواني أو الدقائق",
+      "descEn": "Seek forward by seconds or minutes",
+      "slots": [
+        "seconds"
+      ],
+      "count": 1018
+    },
+    {
+      "intent": "seek_backward",
+      "domain": "playback",
+      "descAr": "إرجاع التشغيل للخلف بعدد من الثواني أو الدقائق",
+      "descEn": "Rewind playback by seconds or minutes",
+      "slots": [
+        "seconds"
+      ],
+      "count": 894
+    },
+    {
+      "intent": "set_volume",
+      "domain": "audio",
+      "descAr": "ضبط مستوى الصوت إلى نسبة محددة (0% - 100%)",
+      "descEn": "Set audio volume to a specific percentage",
+      "slots": [
+        "value"
+      ],
+      "count": 1207
+    },
+    {
+      "intent": "volume_up",
+      "domain": "audio",
+      "descAr": "رفع مستوى الصوت",
+      "descEn": "Increase the volume",
+      "slots": [],
+      "count": 520
+    },
+    {
+      "intent": "volume_down",
+      "domain": "audio",
+      "descAr": "خفض مستوى الصوت",
+      "descEn": "Decrease the volume",
+      "slots": [],
+      "count": 426
+    },
+    {
+      "intent": "mute_audio",
+      "domain": "audio",
+      "descAr": "كتم أو إلغاء كتم الصوت",
+      "descEn": "Mute or unmute audio",
+      "slots": [],
+      "count": 340
+    },
+    {
+      "intent": "set_volume_boost",
+      "domain": "audio",
+      "descAr": "تضخيم الصوت حتى 200% (Volume Booster)",
+      "descEn": "Boost audio loudness up to 200%",
+      "slots": [
+        "value"
+      ],
+      "count": 468
+    },
+    {
+      "intent": "set_speed",
+      "domain": "playback",
+      "descAr": "تغيير سرعة التشغيل (0.25x إلى 3x)",
+      "descEn": "Change playback speed",
+      "slots": [
+        "value"
+      ],
+      "count": 990
+    },
+    {
+      "intent": "set_repeat",
+      "domain": "playback",
+      "descAr": "تغيير وضع التكرار الدائم (إيقاف / الكل / مقطع واحد / A-B)",
+      "descEn": "Set persistent repeat mode (off / all / one / A-B)",
+      "slots": [
+        "mode"
+      ],
+      "count": 1261
+    },
+    {
+      "intent": "toggle_shuffle",
+      "domain": "playback",
+      "descAr": "تفعيل أو إيقاف التشغيل العشوائي (Shuffle)",
+      "descEn": "Toggle shuffle playback mode",
+      "slots": [],
+      "count": 564
+    },
+    {
+      "intent": "set_sleep_timer",
+      "domain": "timer",
+      "descAr": "ضبط مؤقت النوم الدائم (يعمل حتى بعد إغلاق المتصفح أو الجهاز)",
+      "descEn": "Set persistent sleep timer",
+      "slots": [
+        "minutes"
+      ],
+      "count": 2278
+    },
+    {
+      "intent": "cancel_sleep_timer",
+      "domain": "timer",
+      "descAr": "إلغاء مؤقت النوم النشط",
+      "descEn": "Cancel the active sleep timer",
+      "slots": [],
+      "count": 233
+    },
+    {
+      "intent": "check_sleep_timer",
+      "domain": "timer",
+      "descAr": "معرفة الوقت المتبقي في مؤقت النوم",
+      "descEn": "Check remaining sleep timer duration",
+      "slots": [],
+      "count": 116
+    },
+    {
+      "intent": "set_eq_preset",
+      "domain": "audio",
+      "descAr": "تغيير وضع المعادل الصوتي (Equalizer Preset)",
+      "descEn": "Change equalizer preset",
+      "slots": [
+        "preset"
+      ],
+      "count": 1218
+    },
+    {
+      "intent": "set_bass",
+      "domain": "audio",
+      "descAr": "تعديل قوة البيس (Bass Boost)",
+      "descEn": "Adjust bass boost level",
+      "slots": [
+        "value"
+      ],
+      "count": 583
+    },
+    {
+      "intent": "set_reverb",
+      "domain": "audio",
+      "descAr": "ضبط تأثير الصدى (Reverb) والصوت المحيطي ثلاثي الأبعاد",
+      "descEn": "Adjust reverb and 3D surround virtualizer",
+      "slots": [
+        "value"
+      ],
+      "count": 533
+    },
+    {
+      "intent": "set_brightness",
+      "domain": "video",
+      "descAr": "تعديل مستوى إضاءة وسطوع الفيديو/الشاشة",
+      "descEn": "Adjust video player brightness",
+      "slots": [
+        "value"
+      ],
+      "count": 842
+    },
+    {
+      "intent": "set_aspect_ratio",
+      "domain": "video",
+      "descAr": "تغيير نسبة أبعاد الفيديو (Fit, Fill, Stretch, 16:9, 4:3, 21:9)",
+      "descEn": "Change video aspect ratio",
+      "slots": [
+        "mode"
+      ],
+      "count": 597
+    },
+    {
+      "intent": "rotate_video",
+      "domain": "video",
+      "descAr": "تدوير الفيديو 90 درجة",
+      "descEn": "Rotate video orientation",
+      "slots": [],
+      "count": 341
+    },
+    {
+      "intent": "toggle_pip",
+      "domain": "video",
+      "descAr": "تفعيل وضع صورة داخل صورة أو النافذة العائمة (PiP / Floating Window)",
+      "descEn": "Toggle floating window or Picture-in-Picture",
+      "slots": [],
+      "count": 431
+    },
+    {
+      "intent": "toggle_edge_lighting",
+      "domain": "audio",
+      "descAr": "تفعيل أو إيقاف إضاءة الحواف التفاعلية (Galaxy Edge Lighting)",
+      "descEn": "Toggle Galaxy Music style edge lighting",
+      "slots": [],
+      "count": 131
+    },
+    {
+      "intent": "navigate_tab",
+      "domain": "navigation",
+      "descAr": "الانتقال إلى أي صفحة أو تبويب داخل التطبيق",
+      "descEn": "Navigate to any tab or section of the app",
+      "slots": [
+        "tab"
+      ],
+      "count": 1910
+    },
+    {
+      "intent": "search_media",
+      "domain": "search",
+      "descAr": "البحث الذكي عن أي ملف أو فنان أو ألبوم أو نوع",
+      "descEn": "Fuzzy search across all files, artists, albums, and tags",
+      "slots": [
+        "query"
+      ],
+      "count": 1169
+    },
+    {
+      "intent": "library_stats",
+      "domain": "analytics",
+      "descAr": "عرض إحصائيات وتحليل كامل لمكتبة الملفات",
+      "descEn": "Show complete library statistics and analytics",
+      "slots": [],
+      "count": 1392
+    },
+    {
+      "intent": "storage_status",
+      "domain": "storage",
+      "descAr": "عرض حالة التخزين الدائم OPFS والخزنة والمساحة المستخدمة",
+      "descEn": "Show OPFS, Persistent Storage, and Vault space status",
+      "slots": [],
+      "count": 374
+    },
+    {
+      "intent": "switch_language",
+      "domain": "system",
+      "descAr": "تبديل لغة التطبيق بين العربية والإنجليزية",
+      "descEn": "Switch app language between Arabic and English",
+      "slots": [
+        "lang"
+      ],
+      "count": 349
+    },
+    {
+      "intent": "clear_chat",
+      "domain": "system",
+      "descAr": "مسح سجل المحادثة مع الذكاء الاصطناعي",
+      "descEn": "Clear AI chat history",
+      "slots": [],
+      "count": 239
+    },
+    {
+      "intent": "help_capabilities",
+      "domain": "system",
+      "descAr": "عرض قائمة كل قدرات وأوامر المساعد الذكي المحلي",
+      "descEn": "Show all local AI agent capabilities and command examples",
+      "slots": [],
+      "count": 466
+    },
+    {
+      "intent": "greeting",
+      "domain": "conversation",
+      "descAr": "التحية والترحيب والمحادثة الودية",
+      "descEn": "Greetings and friendly conversation",
+      "slots": [],
+      "count": 810
+    }
+  ],
+  "knowledgeAnswers": {
+    "knowledge_storage": {
+      "ar": "يعتمد التطبيق على معمارية تخزين ثلاثية احترافية بدون IndexedDB: (1) قاعدة بيانات PostgreSQL + خزنة ملفات حقيقية تدعم البث الفوري HTTP Range، (2) نظام الملفات الخاص بالمتصفح OPFS (Origin Private File System) مع Persistent Storage لسرعة وأمان وثبات عالٍ، (3) واجهة File System Access API لقراءة وتشغيل وتعديل مجلدات جهازك في مكانها مباشرة بدون نسخها!",
+      "en": "This app uses a 3-tier persistent architecture without IndexedDB: (1) PostgreSQL + Server Media Vault with HTTP Range streaming, (2) Origin Private File System (OPFS) + Persistent Storage API for high-speed native client storage, and (3) File System Access API for direct in-place folder access without copying files."
+    },
+    "knowledge_gestures": {
+      "ar": "إيماءات المشغل الاحترافية: السحب لأعلى/أسفل في الجهة اليمنى للتحكم في الصوت (حتى 200%)، وفي الجهة اليسرى للتحكم في الإضاءة، والسحب يميناً/يساراً للتقديم والترجيع السلس، والنقر المزدوج يميناً/يساراً للقفز ±10 ثوانٍ، والضغط المطول للتسريع 2x، بالإضافة إلى اختصارات لوحة المفاتيح (Space للتشغيل/الإيقاف، الأسهم للتقديم/الصوت، M للكتم، F لملء الشاشة، Ctrl+K للبحث السريع).",
+      "en": "Player gestures: Swipe up/down on the right for Volume (up to 200%), swipe up/down on the left for Brightness, swipe horizontally to Seek, double-tap left/right for ±10s, press & hold for 2x speed. Keyboard shortcuts: Space (Play/Pause), Arrows (Seek/Volume), M (Mute), F (Fullscreen), Ctrl+K (Command Palette)."
+    },
+    "knowledge_formats": {
+      "ar": "يدعم التطبيق جميع صيغ الوسائط والمستندات الاحترافية: الصوت (MP3, FLAC, WAV, AAC, M4A, OGG, OPUS, WEBM)، الفيديو (MP4, WEBM, MOV, MKV, OGV, 3GP, HLS M3U8 + ترجمات SRT/VTT)، الصور (JPG, PNG, WEBP, GIF, SVG, AVIF, BMP مع بيانات EXIF)، والمستندات (PDF عبر PDF.js، Word DOCX عبر Mammoth، Excel XLSX/CSV عبر SheetJS، Markdown، JSON، TXT، وملفات الأكواد البرمجية).",
+      "en": "Supported formats: Audio (MP3, FLAC, WAV, AAC, M4A, OGG, OPUS, WEBM), Video (MP4, WEBM, MOV, MKV, OGV, 3GP, HLS M3U8 + SRT/VTT subtitles), Images (JPG, PNG, WEBP, GIF, SVG, AVIF, BMP with EXIF), and Documents (PDF via PDF.js, DOCX via Mammoth, XLSX/CSV via SheetJS, Markdown, JSON, TXT, and source code)."
+    }
+  }
+}

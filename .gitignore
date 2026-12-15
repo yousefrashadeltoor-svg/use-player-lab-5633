@@ -1,0 +1,7 @@
+node_modules/
+.next/
+out/
+.env
+*.log
+.eslintcache
+src/_api_stash/

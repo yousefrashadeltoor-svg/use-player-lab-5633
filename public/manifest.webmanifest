@@ -1,0 +1,23 @@
+{
+  "name": "USE PLAYER — Joseph MR",
+  "short_name": "USE PLAYER",
+  "description": "مشغل وسائط ومستندات محلي بالكامل: موسيقى، فيديو، صور، PDF، قوائم تشغيل، مساعد ذكي محلي وعمل دون إنترنت.",
+  "id": "/",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#141414",
+  "theme_color": "#141414",
+  "lang": "ar",
+  "dir": "rtl",
+  "categories": ["music", "video", "productivity", "utilities"],
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ],
+  "shortcuts": [
+    { "name": "المكتبة", "url": "./#songs" },
+    { "name": "قوائم التشغيل", "url": "./#playlists" },
+    { "name": "الإعدادات", "url": "./#settings" }
+  ]
+}
